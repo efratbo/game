@@ -1,0 +1,189 @@
+body{
+    background-image: url("imag/levels1.gif");
+    overflow: hidden;
+    
+}
+body>img{
+    height: 35vh;
+    width: 25vw;
+}
+/* חלונית בצד שמאל */
+aside {
+    width: 15vw;
+    height: 98vh;
+    padding-left: 1rem;
+    margin-left: 1rem;
+    float: left;
+    background-color: chocolate;    
+    display: none;
+    
+}
+/* מונה התשובות הנכונות */
+fieldset{
+    width:12vw;
+    height:15vh;
+}
+legend{
+    font-size:3vh;
+    text-align:center;
+}
+h3{
+    font-size:6vh;
+    text-align:center;
+}
+/* שלבים */
+#levels {
+    position: relative;
+    margin-top: 20vh;
+    width: 25vw;
+    padding: 1vw;
+    height: 50vh;
+    background-image: url("imag/backgroundLevel3.jpg");
+    border-radius: 10vh;
+    text-align: center;
+    display: grid;
+}
+#levels > fieldset{
+    width: 23vw;
+    height: 49vh;
+    border-radius: 10vh;
+    margin-top: -1vh;
+}
+.b {
+    font-size: 2vw;
+    background-color: goldenrod;
+    color: white;
+    text-align: center;
+    width: 10vw;
+    height: 9vh;
+    border: none;
+    border-radius: 15rem;
+    margin-left: 0%;
+    display: revert;
+}
+#div1{
+    display: none;
+    background-image: url("imag/win.gif");
+}
+/* חלונית הניווט */
+.dropbtn {
+    background-color: #ffffff;
+    color: black;
+    padding: 1rem;
+    font-size: 1rem;
+    border: none;
+    height: 4vw;
+    width: 4vw;
+    font-size: 1.5vh;
+    margin-left: 0%;
+    display: block;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f1f1f1;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(8, 221, 51, 0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 1rem 3rem;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: rgb(25, 223, 217);
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown:hover .dropbtn {
+    background-color: #3e8e41;
+}
+/* מקלדת */
+button {
+    width: 7vw;
+    min-width: 5%;
+    min-height: 5%;
+    height: 9vh;
+    margin-left: 5vw;
+    margin-top: 0.5rem;
+    display: inline-block;
+}
+body>div>div>button{
+    background-image: url("imag/רקע1.jpg");
+}
+
+body>div{
+    display: none;
+    float:revert;
+    padding:0rem;
+    height:88vh;
+    width:40vw;
+    margin-left:35vw;
+}
+/* טיימר */
+#time{
+    background-color: red;
+    font-size: 9vh;
+    color: white;
+    animation: move 0.5s infinite;
+}
+@keyframes move{
+    0%{
+        opacity: 0%;
+    }
+   
+    100%{
+        opacity: 100%;
+    }
+}
+/* תרגיל */
+p{
+    font-size: 8vh;
+    margin-left: 15vw;
+    margin-top: 0vh;
+}
+/* אינפוט */
+input{
+    width: 8vw;
+    height: 7vh;
+    margin-left: 15vw;
+    margin-top: 0rem;
+    text-align: center;
+}
+/* איש השלג */
+div>img{
+    height: 5vh;
+    width: 3vw;
+}
+/* גיף גלידה */
+aside>img:nth-child(2){
+    height: 60vh;
+    width: 20vw;
+}
+/* תוצאות */
+#div1>fieldset{
+    text-align: center;
+    width: 25vw;
+    height: 40vh;
+    font-size: 7vh;
+    margin-left: 6vw;
+    margin-top: 20vh;
+}
+.con{
+    border:none;
+}
+
+

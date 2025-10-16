@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>דף משחק</title>
+    <script src="javaScript.js"></script>
+    <link href="styleSheetGame.css" rel="stylesheet" />
+</head>
+<body id="body"  onunload="local()">
+    <div id="levels">
+        <fieldset>
+            <legend>&laquo;	<b>בחר שלב</b> &raquo;</legend>
+            <button class="b" onclick="level1()">שלב 1</button><br />
+            <button class="b" onclick="level2()">שלב 2</button><br />
+            <button class="b" onclick="level3()">שלב 3</button><br />
+            <button class="b" onclick="level4()">שלב 4</button>
+            <br /><br />
+        </fieldset>
+    </div>
+    <div id="div1">
+        <fieldset>
+            <legend>&laquo;	<b>תוצאות המשחק</b> &raquo;</legend>
+            <div id="0"></div>
+            <div id="1"></div>
+            <div id="2"></div>
+        </fieldset>
+        <a href="enterPage.html">דף הבית</a>
+        <a href="game.html">שלבים</a>
+    </div>
+    <img id="img" src="imag/iceMen.gif">
+    <aside id="aside">       
+        <div class="dropdown">
+            <button class="dropbtn">☰🍨</button>
+            <div class="dropdown-content">
+                <a href="enterPage.html">דף הבית</a>
+                <a href="modePlay.html">הוראות המשחק</a>
+                <a href="game.html">שלבים</a>
+                <button onclick="init()" class="con">המשך משחק</button>
+
+            </div>
+        </div>
+        <fieldset>
+            <legend>🍧גלידות שניצברו🍧</legend>
+            <h3 id="add">0</h3>
+        </fieldset>
+        <div onclick="stop1()"><img src="imag/stop.png"></div>
+        <img src="imag/headerGif.gif">
+
+    </aside>
+    <a id="time"></a>
+    <div id="div">
+        <img src="imag/clock.gif">
+        <p></p>
+        <h5></h5>
+        <div onclick="sub()">
+            <button>1</button>
+            <button>2</button>
+            <button>3</button> 
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+        </div>
+        <div>
+            <button onclick="deleate()">מחק</button>
+            <button onclick="sub()">0</button>
+            <button class="btn" onclick="game()">אישור</button>
+        </div>        
+    </div>
+    
+</body>
+</html>
